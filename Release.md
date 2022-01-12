@@ -49,3 +49,6 @@
 > 2022/01/11发版
 
 1. 增加配置项`bbox_point_datatype=int/float`，控制bbox点坐标的存储类型
+2. 增加Ctrl+S保存bbox快捷键
+3. 修复翻页后编号不显示的问题
+4. 修复删除bbox后编号不连续的问题
